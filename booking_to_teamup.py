@@ -71,7 +71,7 @@ _NAME_TO_SLACK_ID = {
     "Michael Craig":       "U480M042V",
     "Kane Dickie":         "U03DA4YAFSN",
     "Dean Purcell":        "U4B81DLTW",
-    "Alyse Wright":        "U057GUTGG3W",
+    "Alyse Verstraten":        "U057GUTGG3W",
     "Sylvie Whinray":      "U0A3XK4466S",
     "Tom Augustine":       "U954JL83S",
     "Mark Mitchell":       "U4AJQH95Y",

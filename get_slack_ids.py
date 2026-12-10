@@ -28,7 +28,7 @@ headers = {
 TARGET_NAMES = [
     "Corey Fleming", "Cameron Pitney", "Claudie", "Finn Little",
     "Anna Heath", "Annaleise Shortland", "Jason Dorday", "michael.craig",
-    "Kane Dickie", "dean.purcell", "Alyse Wright", "Sylvie Whinray",
+    "Kane Dickie", "dean.purcell", "Alyse Verstraten", "Sylvie Whinray",
     "Tom Augustine", "mark.mitchell", "Ella Wilks", "Hayden",
     "Michael Morrah", "Sarah Bristow", "Mike Scott", "simon.plumb",
     "dallas.smith", "Darryn Fouhy", "Garth Bray", "Katie Oliver",
